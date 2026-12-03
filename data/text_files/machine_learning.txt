@@ -1,0 +1,7 @@
+Machine learning (ML) is a branch of artificial intelligence where systems learn patterns from data to make predictions or decisions without explicit rule-by-rule programming. Instead of writing rigid if/else rules for every scenario, you give a model examples so it can spot patterns on its own.
+
+Core Types of Machine Learning
+
+• Supervised Learning: Trains on labeled data (inputs paired with known answers) to predict outcomes on new data. Common tasks include regression (predicting a number, like house prices) and classification (predicting a category, like spam vs. not spam).
+• Unsupervised Learning: Finds hidden structure or groups in unlabeled data. A classic example is clustering, such as grouping customers by similar buying habits.
+• Reinforcement Learning: An agent learns by trial and error in an environment, earning rewards or penalties based on its actions.
